@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SafeDrop SL</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f7fcfb;
+  color:#0f3d3e;
+}
+
+/* MAIN PAGE */
+.page{
+  width:90%;
+  margin:20px auto;
+  border:3px solid #0f3d3e;
+  background:white;
+}
+
+/* HEADER (THICK GREEN) */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+  background:#0f3d3e;
+  color:white;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:26px;
+  font-weight:bold;
+}
+
+.logo-shape{
+  width:35px;
+  height:45px;
+  border:3px solid white;
+  clip-path:polygon(50% 0%,100% 60%,75% 100%,25% 100%,0% 60%);
+}
+
+nav a{
+  margin-left:30px;
+  text-decoration:none;
+  color:white;
+  font-weight:bold;
+}
+
+/* HERO (LIGHT GREEN) */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  padding:30px 50px;
+  background:#d7eee9;
+  border-bottom:3px solid #0f3d3e;
+}
+
+.text{width:40%}
+
+.text h1{
+  font-size:40px;
+}
+
+button{
+  border:3px solid #0f3d3e;
+  background:#0f3d3e;
+  color:white;
+  padding:10px 30px;
+}
+
+/* MAP */
+.map{
+  width:50%;
+  height:230px;
+  border:3px solid #0f3d3e;
+}
+
+.map img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* DOTS */
+.dots{
+  text-align:center;
+  margin:10px;
+}
+
+/* TITLE */
+.title{
+  text-align:center;
+  font-weight:bold;
+  margin:10px 0;
+}
+
+/* CARDS */
+.cards{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 40px;
+  border-bottom:3px solid #0f3d3e;
+}
+
+.card{
+  width:22%;
+  border:3px solid #0f3d3e;
+  text-align:center;
+  padding:15px;
+  background:#f2fbf9;
+}
+
+/* ICONS */
+.icon{
+  font-size:30px;
+  margin-bottom:8px;
+}
+
+/* LOCATION ICON */
+.location-icon{
+  width:28px;
+  height:28px;
+  border:3px solid #0f3d3e;
+  border-radius:50% 50% 50% 0;
+  transform:rotate(-45deg);
+  margin:0 auto 10px;
+}
+
+.location-icon::after{
+  content:"";
+  display:block;
+  width:9px;
+  height:9px;
+  border:3px solid #0f3d3e;
+  border-radius:50%;
+  margin:5px;
+}
+
+/* PEOPLE ICON */
+.people-icon{
+  font-size:32px;
+  text-align:center;
+  margin:10px 0;
+}
+
+/* WHY SECTION */
+.why{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 50px;
+  border-bottom:3px solid #0f3d3e;
+}
+
+/* FOOTER CONTENT (LIGHT GREEN) */
+footer{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr 1fr;
+  padding:20px 40px;
+  background:#d7eee9;
+  border-bottom:3px solid #0f3d3e;
+}
+
+/* SOCIAL ICONS */
+.social-icons{
+  display:flex;
+  gap:12px;
+  margin-top:8px;
+}
+
+.social-icons span{
+  width:34px;
+  height:34px;
+  border:3px solid #0f3d3e;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#c8e6dc;
+  font-weight:bold;
+}
+
+/* INPUT */
+.input{
+  border:3px solid #0f3d3e;
+  padding:5px;
+}
+
+/* FINAL FOOTER (THICK GREEN) */
+.copy{
+  text-align:center;
+  padding:12px;
+  background:#0f3d3e;
+  color:white;
+  font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+<header>
+  <div class="logo">
+    <div class="logo-shape"></div>
+    SafeDrop SL
+  </div>
+
+  <nav>
+    <a>Home</a>
+    <a>Report</a>
+    <a>Map</a>
+    <a>About</a>
+    <a>Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="text">
+    <h1>Stay Safe.<br>Report Water Hazards.</h1>
+    <p>Help keep your community safe by reporting unsafe water, flooding and sanitation issues.</p>
+    <button>REPORT NOW</button>
+  </div>
+
+  <div class="map">
+    <img src="../map.png.jpeg">
+  </div>
+</section>
+
+<div class="dots">● ○ ○</div>
+
+<div class="title">HOW IT WORKS</div>
+
+<section class="cards">
+
+  <div class="card">
+    <div class="icon">⚠</div>
+    <b>Report Issue</b>
+    <p>Report unsafe water issues.</p>
+  </div>
+
+  <div class="card">
+    <div class="location-icon"></div>
+    <b>Find Safe Water</b>
+    <p>Locate safe water near you.</p>
+  </div>
+
+  <div class="card">
+    <div class="icon">🔔</div>
+    <b>Get Alerts</b>
+    <p>Receive updates.</p>
+  </div>
+
+  <div class="card">
+    <div class="people-icon">👤👤👤</div>
+    <b>Community Driven</b>
+    <p>Help communities act fast.</p>
+  </div>
+
+</section>
+
+<!-- MIDDLE ICON -->
+<div class="people-icon">👤👤👤</div>
+
+<section class="why">
+  <div>
+    <b>Why SafeDrop SL?</b>
+    <p>We help communities stay safe.</p>
+  </div>
+
+  <div class="people-icon">👤👤👤</div>
+</section>
+
+<footer>
+
+  <div>
+    <b>About Us</b>
+    <p>Promoting clean water and safer communities.</p>
+  </div>
+
+  <div>
+    <b>Quick Links</b>
+    <p>Home<br>Report<br>Map<br>About</p>
+  </div>
+
+  <div>
+    <b>Contact Us</b>
+    <p>info@safedrop.com<br>+232 76 123456</p>
+
+    <div class="social-icons">
+      <span>f</span>
+      <span>𝕏</span>
+      <span>▣</span>
+    </div>
+  </div>
+
+  <div>
+    <b>Newsletter</b>
+    <p>Subscribe for updates</p>
+    <div class="input">Email ✉</div>
+  </div>
+
+</footer>
+
+<div class="copy">© 2026 SafeDrop SL</div>
+
+</div>
+
+</body>
+</html>
